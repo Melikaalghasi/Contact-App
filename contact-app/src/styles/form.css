@@ -1,0 +1,80 @@
+/* .contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.contact-form input::placeholder {
+  color: #94a3b8;
+}
+
+ .contact-form .form-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+} 
+
+.contact-form button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+
+ 
+} 
+ */
+ .contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+  background: #1f2937;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.contact-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #111827;
+  color: #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.contact-form input::placeholder {
+  color: #9ca3af;
+}
+
+.contact-form button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #272c38;
+  color: #f1f5f9;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-2px);
+  background: #333b4c;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}

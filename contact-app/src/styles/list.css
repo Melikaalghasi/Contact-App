@@ -1,0 +1,93 @@
+.contact-list {
+  max-width: 850px;
+  margin: 25px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  direction: rtl;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: linear-gradient(145deg, #00081c, #2a2d35);
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+  flex-wrap: wrap;
+}
+
+.contact-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+}
+
+.card-info {
+  text-align: right;
+  flex: 1 1 65%;
+}
+
+.card-info p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.card-info .label {
+  font-weight: 600;
+  color: #94a3b8;
+  margin-left: 6px;
+}
+
+.card-info .value {
+  color: #f1f5f9;
+  background: #2a3140;
+  padding: 3px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  min-width: 60px;
+}
+
+.card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: flex-start;
+  flex: 1 1 30%;
+}
+
+.card-actions button {
+  padding: 6px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: #2a3140;
+  color: #f1f5f9;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  transition: all 0.25s ease;
+}
+
+.card-actions button.delete-btn {
+  background: #1f2430;
+  color: #f87171;
+}
+
+.card-actions button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  background: #333b4c;
+}
+
+.empty {
+  color: #94a3b8;
+  font-size: 1rem;
+  margin-top: 20px;
+  text-align: center;
+}
